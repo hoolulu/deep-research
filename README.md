@@ -12,7 +12,7 @@ Benchmarked against institutional research structure: conclusions-first, traceab
 
 Built for industry research, trend foresight, competitive scanning, policy analysis, technology deep-dives, and investment memos — not a handful of search summaries, but a report you can actually use.
 
-> **Current version:** [View updates](https://github.com/hoolulu/deep-research/commits/main)
+> **Current version:** v6.0.1 — [Release notes](https://github.com/hoolulu/deep-research/releases/tag/v6.0.1) · [All updates](https://github.com/hoolulu/deep-research/commits/main)
 >
 > 📂 **Browse all sample reports →** [H33研报· 深度调研报告集](https://www.h33.top)
 > — filter, sort, and browse by language and depth.
@@ -322,7 +322,7 @@ You can also manually refresh the browser page anytime by running `python tools/
 
 适合行业研究、趋势前瞻、竞品扫描、政策解读、技术专题、投研备忘——不是搜几条摘要，是交付一份能拿去用的报告。
 
-> **当前版本：** [查看更新](https://github.com/hoolulu/deep-research/commits/main)
+> **当前版本：** v6.0.1 — [发布说明](https://github.com/hoolulu/deep-research/releases/tag/v6.0.1) · [全部更新](https://github.com/hoolulu/deep-research/commits/main)
 >
 > 📂 **浏览所有示例报告 →** [H33研报· 深度调研报告集](https://www.h33.top)
 > 可筛选、排序、按语言和类型浏览所有示例报告。

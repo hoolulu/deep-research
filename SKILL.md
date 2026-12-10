@@ -1,8 +1,8 @@
 ---
 name: deep-research
 description: "Professional deep research report generation — multi-agent collaboration with parallel chapter writing, automatic latest-data targeting, multilingual output, and built-in quality checks."
-version: 6.0.0
-updated: 2026-08-28
+version: 6.0.1
+updated: 2026-12-10
 risk: medium
 author: hoolulu
 repository: https://github.com/hoolulu/deep-research
